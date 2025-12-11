@@ -1,0 +1,33 @@
+#Garage External Temp Sensors Battery Remote
+sensor:
+  #######################################
+  # DS18B20 External Temperature Sensors with Battery
+  - name: "External Temp Sensor Battery Temp 01"
+    unique_id: garage_freezer_01
+    state_topic: "garage/temp/ext_temp_01"
+    unit_of_measurement: "°F"
+    value_template: "{{ value_json.temp_01 }}"
+    
+  - name: "External Temp Sensor Battery Temp 02"
+    unique_id: garage_fridge_01
+    state_topic: "garage/temp/ext_temp_01"
+    unit_of_measurement: "°F"
+    value_template: "{{ value_json.temp_02 }}"
+    
+  - name: "External Temp Sensor Battery Voltage"
+    unique_id: garage_battery_01
+    state_topic: "garage/temp/ext_temp_01"
+    unit_of_measurement: "V"
+    value_template: "{{ value_json.batt }}"
+
+  - name: "External Temp Sensor Battery Power"
+    unique_id: garage_temp_pwr
+    state_topic: "garage/temp/ext_temp_01"
+    value_template: "{{ value_json.pwr }}"
+    
+  - name: "External Temp Sensor Battery WiFi Signal"
+    unique_id: garage_ext_wifisig_01
+    state_topic: "garage/temp/ext_temp_01"
+    unit_of_measurement: "dBm"
+    value_template: "{{ value_json.wifisig }}"
+    
